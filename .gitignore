@@ -1,0 +1,15 @@
+# Downloads folder containing downloaded files
+downloads/
+
+# Moodle config file containing session token
+.moodle_config.json
+
+# Local environment/dependencies files
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# OS-specific files
+.DS_Store
