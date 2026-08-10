@@ -98,17 +98,22 @@ put images in `assets/img/` and replace the `.thumb` block in
 
 ## Putting it online
 
-Everything is static, so any of these work — all free:
+This site is set up for **Firebase Hosting** at
+`https://dpopulargamestore.web.app`. The config lives at the repo root
+(`firebase.json` and `.firebaserc`), and the step-by-step instructions are in
+[`../DEPLOY.md`](../DEPLOY.md).
 
-**GitHub Pages** — push this folder to a repository, then Settings → Pages →
-deploy from branch. If the site is not at the repo root, move these files to a
-`docs/` folder and pick "main branch / docs".
+Short version, once the Firebase project exists:
 
-**Netlify or Vercel** — drag this folder onto the dashboard. Done.
+```bash
+firebase deploy --only hosting
+```
 
-**Any web host** — upload the files by FTP into the public folder.
+Everything is static, so other hosts work too if you ever want to move — Netlify
+or Vercel (drag the folder onto the dashboard), GitHub Pages, or plain FTP to any
+web host.
 
-Then send clients the link. Add it to the Instagram bio too.
+Then send clients the link, and put it in the Instagram bio.
 
 ---
 

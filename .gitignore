@@ -13,3 +13,8 @@ __pycache__/
 
 # OS-specific files
 .DS_Store
+
+# Firebase
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
