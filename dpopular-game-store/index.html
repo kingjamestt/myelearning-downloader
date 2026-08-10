@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>D' Popular Game Store — Game Rentals & Event Hosting</title>
+<meta name="description" content="Rent games for kids' parties, adult limes, birthdays, honeymoons, couples retreats and corporate events. Browse the collection, pick a package and book your date." />
+<meta property="og:title" content="D' Popular Game Store — Game Rentals & Event Hosting" />
+<meta property="og:description" content="Browse our games, choose a package, and book your date." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎲</text></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <span class="logo" aria-hidden="true">🎲</span>
+      <span data-config="businessName">D' Popular Game Store</span>
+    </a>
+    <div class="nav-spacer"></div>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">☰</button>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="games.html">All Games <span class="pill-count" data-package-count hidden>0</span></a>
+      <a href="packages.html">Packages</a>
+      <a href="index.html#contact">Contact</a>
+      <a class="btn btn-primary btn-sm" href="book.html">Book a Date</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">🎉 Game rentals &amp; event hosting</p>
+        <h1>Every game your <span class="grad">lime</span> has been missing.</h1>
+        <p class="lead">
+          Browse the full collection, pick a ready-made package or build your own,
+          then book the date. We deliver, set up, and can even run the games for you.
+        </p>
+        <div class="btn-row" style="margin-top:26px">
+          <a class="btn btn-primary" href="games.html">Browse all games</a>
+          <a class="btn btn-ghost" href="packages.html">See packages</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b id="stat-games">40+</b><span>games in the collection</span></div>
+          <div class="stat"><b id="stat-cats">8</b><span>packages to choose from</span></div>
+          <div class="stat"><b>Any age</b><span>from 3 years to grown folks</span></div>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <h3>How it works</h3>
+        <ol>
+          <li><strong>Browse</strong> Look through the games and add the ones you want.</li>
+          <li><strong>Choose</strong> Pick a package by occasion, or build a custom one.</li>
+          <li><strong>Book</strong> Tell us the date and we confirm with a quote.</li>
+          <li><strong>Play</strong> We drop off and set up — or stay and host it.</li>
+        </ol>
+        <a class="btn btn-accent btn-block" href="book.html" style="margin-top:16px">Book your date</a>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ================= WHAT WE DO ================= -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head center">
+        <p class="kicker">What we do</p>
+        <h2>Three ways to play with us</h2>
+        <p class="lead">Pick the one that fits your plan — you can always change it when we talk.</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>📦 Game rentals</h3>
+          <p class="muted">
+            Choose your games and keep them for the day, the weekend or the week.
+            We deliver, set up and collect. You just play.
+          </p>
+          <a class="btn btn-ghost btn-sm" href="book.html?type=rental" style="margin-top:auto;align-self:flex-start">Rent games</a>
+        </article>
+        <article class="card">
+          <h3>🎤 Event hosting</h3>
+          <p class="muted">
+            We bring the games and a host to run them — scoring, prizes, music cues
+            and keeping the crowd moving from station to station.
+          </p>
+          <a class="btn btn-ghost btn-sm" href="book.html?type=hosting" style="margin-top:auto;align-self:flex-start">Host my event</a>
+        </article>
+        <article class="card">
+          <h3>🧩 Custom packages</h3>
+          <p class="muted">
+            Nothing on the list quite right? Tell us the crowd, the space and the
+            vibe, and we will put a package together for you.
+          </p>
+          <a class="btn btn-ghost btn-sm" href="games.html" style="margin-top:auto;align-self:flex-start">Build my own</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CATEGORIES ================= -->
+  <section class="section section-alt" id="packages">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">Categories</p>
+        <h2>Games grouped by who is playing</h2>
+        <p class="lead">
+          Tap a category to see only the games that suit it — kids, adults, birthdays,
+          events, honeymoons, couples retreats and more.
+        </p>
+      </div>
+      <div class="grid grid-3" id="category-grid"></div>
+      <div class="btn-row" style="margin-top:26px">
+        <a class="btn btn-ghost" href="packages.html">Compare all packages</a>
+        <a class="btn btn-ghost" href="games.html">Or see every game we have</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="section">
+    <div class="wrap" style="max-width:820px">
+      <div class="section-head center">
+        <p class="kicker">Good to know</p>
+        <h2>Questions we get asked</h2>
+      </div>
+
+      <details class="faq">
+        <summary>How far in advance should I book?</summary>
+        <p>At least <span data-config="minNoticeDays">3</span> days ahead so we can confirm availability, but weekends and holiday periods go fast — the earlier the better.</p>
+      </details>
+      <details class="faq">
+        <summary>How much does it cost?</summary>
+        <p>Pricing depends on which games you choose, how long you keep them, and whether you want delivery, setup or a host on site. Send in a booking request and we come back with a quote — no obligation.</p>
+      </details>
+      <details class="faq">
+        <summary>Do you deliver and set up?</summary>
+        <p data-config="deliveryNote">Delivery, setup and collection can be added to any rental — just ask for a quote.</p>
+      </details>
+      <details class="faq">
+        <summary>What areas do you cover?</summary>
+        <p data-config="serviceArea">Trinidad &amp; Tobago — delivery, setup and pickup available.</p>
+      </details>
+      <details class="faq">
+        <summary>Can I mix games from different categories?</summary>
+        <p>Yes. Add any games you like to your package from the <a href="games.html">All Games</a> page and send it in as a custom package — that is what most people do.</p>
+      </details>
+      <details class="faq">
+        <summary>Are the adult games suitable for a mixed crowd?</summary>
+        <p>Games marked <strong>18+</strong> have adult content and are best kept for grown-folks-only events. Tell us the crowd and we will make sure the package matches it.</p>
+      </details>
+      <details class="faq">
+        <summary>What if something breaks?</summary>
+        <p>Normal wear happens and we expect it. Talk to us about anything damaged or missing when we collect and we will sort it out fairly.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT / CTA ================= -->
+  <section class="section section-alt" id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>Ready to lock in your date?</h2>
+        <p class="lead center">
+          Send us the date and what you have in mind. We reply with availability and a quote.
+        </p>
+        <div class="btn-row" style="margin-top:22px">
+          <a class="btn btn-primary" href="book.html">Book a date</a>
+          <a class="btn btn-wa" data-link="whatsapp" target="_blank" rel="noopener">WhatsApp us</a>
+          <a class="btn btn-ghost" data-link="email">Email us</a>
+        </div>
+        <p class="muted" style="margin-top:20px;font-size:0.92rem">
+          📞 <span data-config="phoneDisplay">(868) 000-0000</span>
+          &nbsp;•&nbsp; 🕘 <span data-config="hours">Mon – Sat, 9:00am – 7:00pm</span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html" style="margin-bottom:12px">
+          <span class="logo" aria-hidden="true">🎲</span>
+          <span data-config="businessName">D' Popular Game Store</span>
+        </a>
+        <p data-config="tagline">Games for every lime, every event, every age.</p>
+        <p data-config="serviceArea"></p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="games.html">All games</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="book.html">Book a date</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Reach us</h4>
+        <ul>
+          <li><a data-link="whatsapp" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a data-link="tel"><span data-config="phoneDisplay">(868) 000-0000</span></a></li>
+          <li><a data-link="email"><span data-config="email">hello@example.com</span></a></li>
+          <li><a data-link="instagram" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© <span data-year>2026</span> <span data-config="businessName">D' Popular Game Store</span>. All rights reserved.</span>
+      <span data-config="hours">Mon – Sat, 9:00am – 7:00pm</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/categories.js"></script>
+</body>
+</html>

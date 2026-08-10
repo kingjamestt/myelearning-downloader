@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Packages — D' Popular Game Store</title>
+<meta name="description" content="Game packages by occasion: kids, adults, birthdays, corporate events, honeymoons, couples retreats, team building and game nights — or build your own custom package." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎲</text></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <span class="logo" aria-hidden="true">🎲</span>
+      <span data-config="businessName">D' Popular Game Store</span>
+    </a>
+    <div class="nav-spacer"></div>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">☰</button>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html">Home</a>
+      <a href="games.html">All Games <span class="pill-count" data-package-count hidden>0</span></a>
+      <a href="packages.html" aria-current="page">Packages</a>
+      <a href="index.html#contact">Contact</a>
+      <a class="btn btn-primary btn-sm" href="book.html">Book a Date</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section style="padding:38px 0 10px">
+    <div class="wrap">
+      <p style="color:var(--brand-soft);font-weight:700;text-transform:uppercase;letter-spacing:0.14em;font-size:0.78rem">Packages</p>
+      <h1 style="font-size:clamp(1.9rem,5vw,2.8rem)">Pick the package that fits the occasion</h1>
+      <p class="lead">
+        Each package is a set of games chosen for a particular crowd. Nothing is locked in —
+        we can swap games in and out, or you can build your own from scratch.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:30px">
+    <div class="wrap">
+      <div class="grid grid-3" id="package-list"></div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="wrap">
+      <div class="grid grid-3">
+        <article class="card" style="border-color:var(--accent)">
+          <div style="font-size:2rem" aria-hidden="true">🧩</div>
+          <h3>Custom package</h3>
+          <p class="muted">
+            Go through the full collection, add whatever you want to your list, and send it
+            in as your own package. Mix kids' games with adult games, giant games with board
+            games — it is your event.
+          </p>
+          <div class="btn-row" style="margin-top:auto">
+            <a class="btn btn-accent btn-sm" href="games.html">Build my package</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div style="font-size:2rem" aria-hidden="true">🎤</div>
+          <h3>Hosted event add-on</h3>
+          <p class="muted">
+            Add a host to any package. We set up the stations, explain the games, keep score,
+            run the prize giving and pack everything away at the end.
+          </p>
+          <div class="btn-row" style="margin-top:auto">
+            <a class="btn btn-ghost btn-sm" href="book.html?type=hosting">Ask about hosting</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div style="font-size:2rem" aria-hidden="true">🚚</div>
+          <h3>Delivery &amp; setup</h3>
+          <p class="muted" data-config="deliveryNote">
+            Delivery, setup and collection can be added to any rental — just ask for a quote.
+          </p>
+          <p class="muted" data-config="serviceArea"></p>
+          <div class="btn-row" style="margin-top:auto">
+            <a class="btn btn-ghost btn-sm" href="book.html?type=enquiry">Check my area</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>Not sure which one to pick?</h2>
+        <p class="lead center">
+          Tell us the occasion, how many people and the age range. We will suggest a package
+          and send a quote.
+        </p>
+        <div class="btn-row" style="margin-top:22px">
+          <a class="btn btn-primary" href="book.html?type=enquiry">Ask us</a>
+          <a class="btn btn-wa" data-link="whatsapp" target="_blank" rel="noopener">WhatsApp us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html" style="margin-bottom:12px">
+          <span class="logo" aria-hidden="true">🎲</span>
+          <span data-config="businessName">D' Popular Game Store</span>
+        </a>
+        <p data-config="tagline"></p>
+        <p data-config="serviceArea"></p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="games.html">All games</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="book.html">Book a date</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Reach us</h4>
+        <ul>
+          <li><a data-link="whatsapp" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a data-link="tel"><span data-config="phoneDisplay"></span></a></li>
+          <li><a data-link="email"><span data-config="email"></span></a></li>
+          <li><a data-link="instagram" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© <span data-year></span> <span data-config="businessName"></span>. All rights reserved.</span>
+      <span data-config="hours"></span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/categories.js"></script>
+</body>
+</html>

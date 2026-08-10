@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>All Games — D' Popular Game Store</title>
+<meta name="description" content="The full list of games available to rent — board games, card games, giant lawn games, arcade machines and party games. Filter by category, age and setting." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎲</text></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <span class="logo" aria-hidden="true">🎲</span>
+      <span data-config="businessName">D' Popular Game Store</span>
+    </a>
+    <div class="nav-spacer"></div>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">☰</button>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html">Home</a>
+      <a href="games.html" aria-current="page">All Games <span class="pill-count" data-package-count hidden>0</span></a>
+      <a href="packages.html">Packages</a>
+      <a href="index.html#contact">Contact</a>
+      <a class="btn btn-primary btn-sm" href="book.html">Book a Date</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section style="padding:38px 0 22px">
+    <div class="wrap">
+      <p class="kicker" style="color:var(--brand-soft);font-weight:700;text-transform:uppercase;letter-spacing:0.14em;font-size:0.78rem">The collection</p>
+      <h1 style="font-size:clamp(1.9rem,5vw,2.8rem)">Every game we have</h1>
+      <p class="lead">
+        Filter by category to see what suits your crowd, or search for something by name.
+        Tap <strong>+ Add</strong> on anything you want and it goes into your package —
+        then send it in when you book.
+      </p>
+    </div>
+  </section>
+
+  <div class="toolbar">
+    <div class="wrap">
+      <div class="controls">
+        <div class="search-field">
+          <label class="sr-only" for="search" style="position:absolute;left:-9999px">Search games</label>
+          <input type="search" id="search" placeholder="Search games…" autocomplete="off" />
+        </div>
+        <label class="sr-only" for="filter-type" style="position:absolute;left:-9999px">Game type</label>
+        <select id="filter-type" style="flex:0 1 190px"></select>
+        <label class="sr-only" for="filter-place" style="position:absolute;left:-9999px">Indoor or outdoor</label>
+        <select id="filter-place" style="flex:0 1 190px"></select>
+        <label class="sr-only" for="sort" style="position:absolute;left:-9999px">Sort by</label>
+        <select id="sort" style="flex:0 1 170px">
+          <option value="name">Sort: A – Z</option>
+          <option value="players">Sort: group size</option>
+          <option value="type">Sort: game type</option>
+        </select>
+      </div>
+      <div class="chips" id="category-chips" role="group" aria-label="Filter by category"></div>
+    </div>
+  </div>
+
+  <section style="padding:0 0 60px">
+    <div class="wrap">
+      <div class="result-line">
+        <span id="result-count">Loading…</span>
+        <button type="button" class="btn btn-ghost btn-sm" id="clear-filters">Clear filters</button>
+      </div>
+
+      <div class="grid grid-4" id="game-grid"></div>
+
+      <div class="empty-state" id="empty-state" hidden>
+        <p style="font-size:2.4rem;margin-bottom:4px">🔍</p>
+        <h3>No games match that</h3>
+        <p>Try a different category, or clear the filters and start again.</p>
+        <p style="margin-top:18px">
+          Looking for something specific that is not listed?
+          <a href="book.html?type=enquiry">Ask us</a> — the collection grows all the time.
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="basket-bar" id="basket-bar">
+  <div class="wrap inner">
+    <span aria-hidden="true" style="font-size:1.3rem">🧩</span>
+    <div>
+      <strong id="basket-count">0 games</strong>
+      <span class="muted" style="display:block;font-size:0.85rem">in your custom package</span>
+    </div>
+    <div class="btn-row">
+      <button type="button" class="btn btn-ghost btn-sm" id="clear-package">Clear</button>
+      <a class="btn btn-accent btn-sm" href="book.html">Book these games →</a>
+    </div>
+  </div>
+</div>
+
+<dialog id="game-dialog" aria-labelledby="dialog-title">
+  <div class="modal-body"></div>
+</dialog>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html" style="margin-bottom:12px">
+          <span class="logo" aria-hidden="true">🎲</span>
+          <span data-config="businessName">D' Popular Game Store</span>
+        </a>
+        <p data-config="tagline"></p>
+        <p data-config="serviceArea"></p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="games.html">All games</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="book.html">Book a date</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Reach us</h4>
+        <ul>
+          <li><a data-link="whatsapp" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a data-link="tel"><span data-config="phoneDisplay"></span></a></li>
+          <li><a data-link="email"><span data-config="email"></span></a></li>
+          <li><a data-link="instagram" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© <span data-year></span> <span data-config="businessName"></span>. All rights reserved.</span>
+      <span data-config="hours"></span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/catalogue.js"></script>
+</body>
+</html>

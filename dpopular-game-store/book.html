@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Book a Date — D' Popular Game Store</title>
+<meta name="description" content="Book a date to rent games, have your event hosted, or send us a question. Tell us the date, the crowd and the games you want and we come back with a quote." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎲</text></svg>" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <span class="logo" aria-hidden="true">🎲</span>
+      <span data-config="businessName">D' Popular Game Store</span>
+    </a>
+    <div class="nav-spacer"></div>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">☰</button>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html">Home</a>
+      <a href="games.html">All Games <span class="pill-count" data-package-count hidden>0</span></a>
+      <a href="packages.html">Packages</a>
+      <a href="index.html#contact">Contact</a>
+      <a class="btn btn-primary btn-sm" href="book.html" aria-current="page">Book a Date</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section style="padding:38px 0 24px">
+    <div class="wrap" style="max-width:860px">
+      <p style="color:var(--brand-soft);font-weight:700;text-transform:uppercase;letter-spacing:0.14em;font-size:0.78rem">Booking</p>
+      <h1 style="font-size:clamp(1.9rem,5vw,2.8rem)">Book your date</h1>
+      <p class="lead">
+        Fill this out and we will confirm availability and send a quote. It takes about a
+        minute — nothing is charged here and nothing is final until we speak.
+      </p>
+    </div>
+  </section>
+
+  <section style="padding-bottom:70px">
+    <div class="wrap" style="max-width:860px">
+
+      <!-- ---------- success panel ---------- -->
+      <div class="form-success" id="booking-success" hidden>
+        <p style="font-size:2.6rem;margin:0">✅</p>
+        <h2>Almost done — send it through</h2>
+        <p class="muted">
+          Your request is ready. Tap below to send it to us, and we will reply with
+          availability and a quote.
+        </p>
+        <div class="btn-row" id="success-links" style="justify-content:center;margin-top:8px"></div>
+        <p class="muted" style="margin-top:18px;font-size:0.9rem">
+          Prefer to call? <span data-config="phoneDisplay"></span> · <span data-config="hours"></span>
+        </p>
+      </div>
+
+      <!-- ---------- the form ---------- -->
+      <form class="form-card" id="booking-form" novalidate>
+
+        <fieldset>
+          <legend><span class="n">1</span> What do you need?</legend>
+          <p class="hint">Pick the one closest to what you have in mind.</p>
+          <div class="radio-cards">
+            <label class="radio-card">
+              <input type="radio" name="requestType" value="rental" checked />
+              <b>📦 Rent games</b>
+              <span>We drop off the games, you run your own event.</span>
+            </label>
+            <label class="radio-card">
+              <input type="radio" name="requestType" value="hosting" />
+              <b>🎤 Host my event</b>
+              <span>We bring the games and a host to run everything.</span>
+            </label>
+            <label class="radio-card">
+              <input type="radio" name="requestType" value="enquiry" />
+              <b>💬 Just a question</b>
+              <span>No date yet — you want prices or advice first.</span>
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset data-when-booking>
+          <legend><span class="n">2</span> The occasion</legend>
+          <p class="hint">This tells us which games will land best with your crowd.</p>
+
+          <div class="field">
+            <label for="category">Package / category <span class="req">*</span></label>
+            <select id="category" name="category" required></select>
+            <p class="help">Not sure? Choose “Not sure yet” and we will recommend one.</p>
+            <p class="error-msg">Please choose a package.</p>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="event-type">Type of event</label>
+              <input type="text" id="event-type" name="eventType" placeholder="Birthday, family day, retreat…" />
+            </div>
+            <div class="field">
+              <label for="guests">How many people</label>
+              <input type="number" id="guests" name="guests" min="1" max="1000" placeholder="e.g. 25" />
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset data-when-booking>
+          <legend><span class="n">3</span> Date &amp; place</legend>
+          <p class="hint">
+            Please book at least <span data-config="minNoticeDays">3</span> days ahead where you can.
+          </p>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="event-date">Date you want <span class="req">*</span></label>
+              <input type="date" id="event-date" name="eventDate" required />
+              <p class="error-msg">Please choose a date.</p>
+            </div>
+            <div class="field">
+              <label for="event-time">Start time</label>
+              <input type="time" id="event-time" name="eventTime" />
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="duration">How long do you need the games?</label>
+              <select id="duration" name="duration">
+                <option value="">Select…</option>
+                <option>A few hours</option>
+                <option>Full day</option>
+                <option>Overnight (drop off and collect next day)</option>
+                <option>Weekend</option>
+                <option>A week</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="setup">Delivery &amp; setup</label>
+              <select id="setup" name="setup">
+                <option value="">Select…</option>
+                <option>Please deliver, set up and collect</option>
+                <option>Deliver only — we will set up</option>
+                <option>We will collect and return the games ourselves</option>
+                <option>Not sure — please advise</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="location">Where is it? <span class="req">*</span></label>
+            <input type="text" id="location" name="location" required placeholder="Area / town, and indoor or outdoor" />
+            <p class="help">A general area is enough for now — we will get the full address when we confirm.</p>
+            <p class="error-msg">Please tell us the area.</p>
+          </div>
+        </fieldset>
+
+        <fieldset data-when-booking>
+          <legend><span class="n">4</span> Your games</legend>
+          <p class="hint">
+            Anything you added from the <a href="games.html">All Games</a> page shows up here.
+            Leave it empty and we will suggest games to match your package.
+          </p>
+          <ul class="selected-games" id="selected-games"></ul>
+          <p class="form-note" id="package-empty">
+            🧩 No games picked yet — that is fine.
+            <a href="games.html">Browse the collection</a> if you want to choose your own.
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend><span class="n">5</span> Your details</legend>
+          <p class="hint">So we can get back to you with availability and a quote.</p>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="name">Name <span class="req">*</span></label>
+              <input type="text" id="name" name="name" required autocomplete="name" />
+              <p class="error-msg">Please tell us your name.</p>
+            </div>
+            <div class="field">
+              <label for="phone">Phone / WhatsApp <span class="req">*</span></label>
+              <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="868 000 0000" />
+              <p class="error-msg">Please give us a number to reach you.</p>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" placeholder="optional" />
+            <p class="error-msg">That email address does not look right.</p>
+          </div>
+
+          <div class="field">
+            <label for="message">Anything else we should know?</label>
+            <textarea id="message" name="message" placeholder="Age range of the crowd, space available, a game you are looking for, budget…"></textarea>
+          </div>
+        </fieldset>
+
+        <button type="submit" class="btn btn-primary btn-block" style="padding:16px">
+          Send my booking request
+        </button>
+        <p class="muted center" style="font-size:0.85rem;margin-top:14px">
+          No payment is taken on this site. We confirm the date and price with you first.
+        </p>
+      </form>
+
+      <div class="grid grid-3" style="margin-top:34px">
+        <div class="card">
+          <h3>💬 Rather message us?</h3>
+          <p class="muted" style="font-size:0.94rem">Send a quick message and we will take it from there.</p>
+          <a class="btn btn-wa btn-sm" data-link="whatsapp" target="_blank" rel="noopener" style="margin-top:auto;align-self:flex-start">WhatsApp</a>
+        </div>
+        <div class="card">
+          <h3>📞 Call us</h3>
+          <p class="muted" style="font-size:0.94rem"><span data-config="hours"></span></p>
+          <a class="btn btn-ghost btn-sm" data-link="tel" style="margin-top:auto;align-self:flex-start"><span data-config="phoneDisplay"></span></a>
+        </div>
+        <div class="card">
+          <h3>📸 See us in action</h3>
+          <p class="muted" style="font-size:0.94rem">Photos and videos from recent events.</p>
+          <a class="btn btn-ghost btn-sm" data-link="instagram" target="_blank" rel="noopener" style="margin-top:auto;align-self:flex-start">Instagram</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html" style="margin-bottom:12px">
+          <span class="logo" aria-hidden="true">🎲</span>
+          <span data-config="businessName">D' Popular Game Store</span>
+        </a>
+        <p data-config="tagline"></p>
+        <p data-config="serviceArea"></p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="games.html">All games</a></li>
+          <li><a href="packages.html">Packages</a></li>
+          <li><a href="book.html">Book a date</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Reach us</h4>
+        <ul>
+          <li><a data-link="whatsapp" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a data-link="tel"><span data-config="phoneDisplay"></span></a></li>
+          <li><a data-link="email"><span data-config="email"></span></a></li>
+          <li><a data-link="instagram" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© <span data-year></span> <span data-config="businessName"></span>. All rights reserved.</span>
+      <span data-config="hours"></span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/booking.js"></script>
+</body>
+</html>
